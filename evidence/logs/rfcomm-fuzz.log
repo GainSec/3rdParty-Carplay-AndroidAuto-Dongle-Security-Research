@@ -1,0 +1,17 @@
+[2026-01-10T08:25:19.670235] Starting RFCOMM fuzz: mac=14:85:54:03:1F:B7, channels=[1, 2, 7], log=/home/nigel/autopro/rfcomm-fuzz.log
+[2026-01-10T08:25:19.670522] [CH 1] connect
+[2026-01-10T08:25:19.724206] [CH 1] connect failed: [Errno 77] File descriptor in bad state
+[2026-01-10T08:25:19.724469] [CH 2] connect
+[2026-01-10T08:25:19.756188] [CH 2] connect failed: [Errno 77] File descriptor in bad state
+[2026-01-10T08:25:19.756427] [CH 7] connect
+[2026-01-10T08:25:19.756624] [CH 7] connect failed: [Errno 16] Device or resource busy
+[2026-01-10T08:25:19.756766] Done.
+[2026-01-10T08:35:48.450382+00:00] Starting RFCOMM fuzz: mac=14:85:54:03:1F:B7, channels=[1, 2, 7], log=/home/nigel/autopro/rfcomm-fuzz.log
+[2026-01-10T08:35:58.462645+00:00] [CTL] bluetoothctl connect failed/timeout: Command '['bluetoothctl', 'connect', '14:85:54:03:1F:B7']' timed out after 10 seconds
+[2026-01-10T08:35:58.463932+00:00] [CH 1] connect
+[2026-01-10T08:35:58.564226+00:00] [CH 1] connect failed: [Errno 77] File descriptor in bad state
+[2026-01-10T08:35:58.564533+00:00] [CH 2] connect
+[2026-01-10T08:35:58.628231+00:00] [CH 2] connect failed: [Errno 77] File descriptor in bad state
+[2026-01-10T08:35:58.628496+00:00] [CH 7] connect
+[2026-01-10T08:35:58.628758+00:00] [CH 7] connect failed: [Errno 16] Device or resource busy
+[2026-01-10T08:35:58.628957+00:00] Done.

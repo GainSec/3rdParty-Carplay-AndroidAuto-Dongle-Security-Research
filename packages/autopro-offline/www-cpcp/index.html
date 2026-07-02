@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=0,maximum-scale=1">
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+    <title>cpcp - CarPlay Direct Control</title>
+    <link rel="stylesheet" href="css/weui.min.css">
+    <link rel="stylesheet" href="css/cpcp.css">
+</head>
+<body ontouchstart>
+<div class="container">
+    <!-- Header -->
+    <div class="cpcp-header">
+        <span class="cpcp-title">CPCP <span class="cpcp-subtitle">DIRECT</span></span>
+        <span class="cpcp-status" id="status-indicator">
+            <span class="status-dot disconnected" id="status-dot"></span>
+            <span id="status-text">Disconnected</span>
+        </span>
+    </div>
+
+    <!-- Mode indicator -->
+    <div class="cpcp-mode" id="mode-indicator">
+        <span class="mode-badge">libcarplay.so</span>
+        <span class="mode-info" id="mode-info">Loading...</span>
+    </div>
+
+    <!-- Touch Pad -->
+    <div class="cpcp-section">
+        <div class="cpcp-touchpad" id="touchpad">
+            <div class="touchpad-label">Touch Pad</div>
+            <div class="touchpad-hint">Tap, swipe, or multi-touch</div>
+            <div class="touch-indicator" id="touch-indicator"></div>
+        </div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="cpcp-section">
+        <div class="cpcp-buttons">
+            <button class="cpcp-btn cpcp-btn-primary" id="btn-siri">SIRI</button>
+            <button class="cpcp-btn cpcp-btn-default" id="btn-home">HOME</button>
+            <button class="cpcp-btn cpcp-btn-default" id="btn-back">BACK</button>
+        </div>
+    </div>
+
+    <!-- Media Controls -->
+    <div class="cpcp-section">
+        <div class="cpcp-media">
+            <button class="cpcp-btn cpcp-btn-media" id="btn-prev">&#x23EE;</button>
+            <button class="cpcp-btn cpcp-btn-media cpcp-btn-play" id="btn-playpause">&#x23EF;</button>
+            <button class="cpcp-btn cpcp-btn-media" id="btn-next">&#x23ED;</button>
+        </div>
+    </div>
+
+    <!-- Volume Control -->
+    <div class="cpcp-section">
+        <div class="cpcp-volume">
+            <span class="volume-label">VOL</span>
+            <input type="range" min="0" max="100" value="50" class="cpcp-slider" id="volume-slider">
+            <span class="volume-value" id="volume-value">50</span>
+        </div>
+    </div>
+
+    <!-- Knob Control -->
+    <div class="cpcp-section">
+        <div class="cpcp-knob-section">
+            <span class="knob-label">KNOB</span>
+            <button class="cpcp-btn cpcp-btn-knob" id="btn-knob-left">&#x25C0;</button>
+            <button class="cpcp-btn cpcp-btn-knob" id="btn-knob-press">&#x25CF;</button>
+            <button class="cpcp-btn cpcp-btn-knob" id="btn-knob-right">&#x25B6;</button>
+        </div>
+    </div>
+
+    <!-- Phone Controls -->
+    <div class="cpcp-section">
+        <div class="cpcp-phone">
+            <span class="section-label">Phone</span>
+            <button class="cpcp-btn cpcp-btn-answer" id="btn-answer">Answer</button>
+            <button class="cpcp-btn cpcp-btn-hangup" id="btn-hangup">Hangup</button>
+        </div>
+    </div>
+
+    <!-- Session Controls -->
+    <div class="cpcp-section">
+        <div class="cpcp-session">
+            <span class="section-label">Session</span>
+            <button class="cpcp-btn cpcp-btn-default" id="btn-start">Start</button>
+            <button class="cpcp-btn cpcp-btn-default" id="btn-stop">Stop</button>
+            <button class="cpcp-btn cpcp-btn-default" id="btn-restart">Restart</button>
+        </div>
+    </div>
+
+    <!-- Capture Controls -->
+    <div class="cpcp-section">
+        <div class="cpcp-capture">
+            <span class="section-label">Capture</span>
+            <div class="capture-row">
+                <button class="cpcp-btn cpcp-btn-capture" id="btn-screen-capture">Screen</button>
+                <button class="cpcp-btn cpcp-btn-capture" id="btn-audio-capture">Audio</button>
+                <button class="cpcp-btn cpcp-btn-capture" id="btn-keyframe">Keyframe</button>
+            </div>
+            <div class="capture-status" id="capture-status">
+                <span class="capture-stat">Screen: <span id="screen-frames">0</span> frames</span>
+                <span class="capture-stat">Audio: <span id="audio-samples">0</span> samples</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Duck Controls -->
+    <div class="cpcp-section">
+        <div class="cpcp-duck">
+            <span class="section-label">Audio Duck</span>
+            <button class="cpcp-btn cpcp-btn-default" id="btn-duck">Duck</button>
+            <button class="cpcp-btn cpcp-btn-default" id="btn-unduck">Unduck</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="cpcp-footer">
+        <p>cpcp v2.0 | Direct libcarplay.so Control | Security Research</p>
+    </div>
+</div>
+
+<script src="js/cpcp.js"></script>
+</body>
+</html>

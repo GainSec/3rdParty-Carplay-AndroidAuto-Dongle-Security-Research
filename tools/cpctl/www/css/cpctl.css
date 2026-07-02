@@ -1,0 +1,315 @@
+/* cpctl - CarPlay Control Styles */
+
+* {
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif;
+    background: #1a1a2e;
+    color: #eee;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 10px;
+}
+
+/* Header */
+.cpctl-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+    border-bottom: 1px solid #333;
+    margin-bottom: 15px;
+}
+
+.cpctl-title {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.cpctl-status {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    color: #888;
+}
+
+.status-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 6px;
+    transition: background-color 0.3s;
+}
+
+.status-dot.connected {
+    background-color: #4CAF50;
+    box-shadow: 0 0 8px #4CAF50;
+}
+
+.status-dot.disconnected {
+    background-color: #f44336;
+}
+
+/* Sections */
+.cpctl-section {
+    margin-bottom: 15px;
+}
+
+.section-label {
+    font-size: 12px;
+    color: #888;
+    margin-right: 10px;
+    min-width: 50px;
+}
+
+/* Touch Pad */
+.cpctl-touchpad {
+    position: relative;
+    background: linear-gradient(145deg, #16213e, #1a1a2e);
+    border: 2px solid #333;
+    border-radius: 12px;
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    touch-action: none;
+    cursor: pointer;
+    user-select: none;
+}
+
+.touchpad-label {
+    font-size: 16px;
+    color: #555;
+    pointer-events: none;
+}
+
+.touchpad-hint {
+    font-size: 11px;
+    color: #444;
+    margin-top: 5px;
+    pointer-events: none;
+}
+
+.touch-indicator {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: rgba(76, 175, 80, 0.5);
+    border: 2px solid #4CAF50;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.1s;
+}
+
+.touch-indicator.active {
+    opacity: 1;
+}
+
+/* Buttons */
+.cpctl-buttons,
+.cpctl-media,
+.cpctl-phone,
+.cpctl-session,
+.cpctl-knob-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.cpctl-btn {
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    min-width: 70px;
+}
+
+.cpctl-btn:active {
+    transform: scale(0.95);
+}
+
+.cpctl-btn-default {
+    background: #2d3748;
+    color: #eee;
+}
+
+.cpctl-btn-default:active {
+    background: #4a5568;
+}
+
+.cpctl-btn-primary {
+    background: linear-gradient(145deg, #4a90d9, #357abd);
+    color: white;
+}
+
+.cpctl-btn-primary:active {
+    background: linear-gradient(145deg, #357abd, #2563a0);
+}
+
+/* Media buttons */
+.cpctl-btn-media {
+    background: #2d3748;
+    color: #eee;
+    font-size: 24px;
+    padding: 15px 25px;
+    min-width: 60px;
+}
+
+.cpctl-btn-play {
+    background: linear-gradient(145deg, #4CAF50, #388E3C);
+    color: white;
+    font-size: 28px;
+    padding: 15px 30px;
+}
+
+.cpctl-btn-play:active {
+    background: linear-gradient(145deg, #388E3C, #2E7D32);
+}
+
+/* Knob buttons */
+.cpctl-btn-knob {
+    background: #2d3748;
+    color: #eee;
+    font-size: 18px;
+    padding: 12px 18px;
+    border-radius: 50%;
+    min-width: 50px;
+    width: 50px;
+    height: 50px;
+}
+
+.knob-label,
+.volume-label {
+    font-size: 12px;
+    color: #888;
+    margin-right: 10px;
+    min-width: 35px;
+}
+
+/* Phone buttons */
+.cpctl-btn-answer {
+    background: linear-gradient(145deg, #4CAF50, #388E3C);
+    color: white;
+}
+
+.cpctl-btn-hangup {
+    background: linear-gradient(145deg, #f44336, #d32f2f);
+    color: white;
+}
+
+/* Volume slider */
+.cpctl-volume {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background: #16213e;
+    border-radius: 8px;
+}
+
+.cpctl-slider {
+    flex: 1;
+    -webkit-appearance: none;
+    appearance: none;
+    height: 6px;
+    background: #333;
+    border-radius: 3px;
+    outline: none;
+}
+
+.cpctl-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    background: #4a90d9;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.cpctl-slider::-moz-range-thumb {
+    width: 20px;
+    height: 20px;
+    background: #4a90d9;
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+}
+
+.volume-value {
+    font-size: 12px;
+    color: #888;
+    margin-left: 10px;
+    min-width: 25px;
+    text-align: right;
+}
+
+/* Footer */
+.cpctl-footer {
+    text-align: center;
+    padding: 20px;
+    color: #555;
+    font-size: 11px;
+}
+
+/* Responsive */
+@media (max-width: 360px) {
+    .cpctl-btn {
+        padding: 10px 15px;
+        font-size: 13px;
+        min-width: 60px;
+    }
+
+    .cpctl-touchpad {
+        height: 160px;
+    }
+}
+
+/* Active state feedback */
+.cpctl-btn.pressed {
+    transform: scale(0.92);
+    filter: brightness(0.8);
+}
+
+/* Loading state */
+.cpctl-btn.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Toast notifications */
+.cpctl-toast {
+    position: fixed;
+    bottom: 80px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-size: 13px;
+    z-index: 1000;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.cpctl-toast.show {
+    opacity: 1;
+}

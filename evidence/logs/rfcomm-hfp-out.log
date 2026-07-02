@@ -1,0 +1,45 @@
+[2026-01-11T06:50:05.874138+00:00] === HFP Targeted Fuzz with USB Crash Detection ===
+[2026-01-11T06:50:05.874235+00:00] Target: 14:85:54:03:1F:B7 CH 7
+[2026-01-11T06:50:05.874266+00:00] USB device: 05ac:12a8
+[2026-01-11T06:50:05.881823+00:00] USB device present: Device 034
+[2026-01-11T06:50:05.881929+00:00] Generated 52 payloads
+[2026-01-11T06:50:07.546145+00:00] [0] 'basic AT': sent 4/4 bytes
+[2026-01-11T06:50:07.646469+00:00] [0] recv: b'AT+BRSF=0\n\n'
+[2026-01-11T06:50:07.672412+00:00] [1] 'features query': sent 11/11 bytes
+[2026-01-11T06:50:07.798009+00:00] [2] 'indicator query': sent 10/10 bytes
+[2026-01-11T06:50:08.008100+00:00] [3] 'indicator test': sent 11/11 bytes
+[2026-01-11T06:50:08.134565+00:00] [4] 'enable indicators': sent 17/17 bytes
+[2026-01-11T06:50:08.261605+00:00] [5] 'call hold test': sent 11/11 bytes
+[2026-01-11T06:50:08.388463+00:00] [6] 'caller ID enable': sent 11/11 bytes
+[2026-01-11T06:50:08.514756+00:00] [7] 'speaker volume': sent 11/11 bytes
+[2026-01-11T06:50:08.640849+00:00] [8] 'mic volume': sent 11/11 bytes
+[2026-01-11T06:50:08.765211+00:00] [9] 'truncated cmd': sent 5/5 bytes
+[2026-01-11T06:50:08.889420+00:00] [10] 'missing param': sent 10/10 bytes
+[2026-01-11T06:50:09.105851+00:00] [11] 'negative param': sent 12/12 bytes
+[2026-01-11T06:50:09.232195+00:00] [12] 'huge number': sent 30/30 bytes
+[2026-01-11T06:50:09.357767+00:00] [13] 'string instead of int': sent 14/14 bytes
+[2026-01-11T06:50:09.483103+00:00] [14] 'long cmd name': sent 105/105 bytes
+[2026-01-11T06:50:09.610143+00:00] [15] 'very long cmd name': sent 505/505 bytes
+[2026-01-11T06:50:09.736635+00:00] [16] '1K cmd name': sent 1005/1005 bytes
+[2026-01-11T06:50:09.864275+00:00] [17] '100 digit number': sent 110/110 bytes
+[2026-01-11T06:50:09.990582+00:00] [18] '500 digit number': sent 510/510 bytes
+[2026-01-11T06:50:10.209803+00:00] [19] 'format %n': sent 18/18 bytes
+[2026-01-11T06:50:10.338140+00:00] [20] 'format %s': sent 18/18 bytes
+[2026-01-11T06:50:10.464296+00:00] [21] 'format %x': sent 18/18 bytes
+[2026-01-11T06:50:10.588268+00:00] [22] 'many %n': sent 110/110 bytes
+[2026-01-11T06:50:10.714497+00:00] [23] 'null in param': sent 12/12 bytes
+[2026-01-11T06:50:10.841115+00:00] [24] 'null after AT': sent 12/12 bytes
+[2026-01-11T06:50:10.967389+00:00] [25] 'null prefix': sent 12/12 bytes
+[2026-01-11T06:50:11.093845+00:00] [26] 'null suffix': sent 120/120 bytes
+[2026-01-11T06:50:11.295463+00:00] [27] 'no CRLF': sent 9/9 bytes
+[2026-01-11T06:50:11.422792+00:00] [28] 'CR only': sent 10/10 bytes
+[2026-01-11T06:50:11.549090+00:00] [29] 'LF only': sent 10/10 bytes
+[2026-01-11T06:50:11.675125+00:00] [30] 'repeated cmd': sent 110/1100 bytes
+[2026-01-11T06:50:11.801307+00:00] [31] '0xFF sled 64': ERROR - [Errno 11] Resource temporarily unavailable
+[2026-01-11T06:50:19.135240+00:00] Reconnect failed, aborting
+[2026-01-11T06:50:19.337711+00:00] === SUMMARY ===
+[2026-01-11T06:50:19.337932+00:00] Total payloads: 52
+[2026-01-11T06:50:19.338054+00:00] I/O errors: 1
+[2026-01-11T06:50:19.338162+00:00] Confirmed crashes (USB): 0
+[2026-01-11T06:50:19.338268+00:00] I/O ERROR DETAILS:
+[2026-01-11T06:50:19.338375+00:00]   [31] '0xFF sled 64': [Errno 11] Resource temporarily unavailable

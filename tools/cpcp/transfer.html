@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>cpcp Deployment - File Transfer Guide</title>
+    <style>
+        body { font-family: -apple-system, monospace; background: #1a1a2e; color: #eee; padding: 20px; max-width: 800px; margin: 0 auto; }
+        h1 { color: #00ff88; }
+        h2 { color: #00cc66; border-bottom: 1px solid #333; padding-bottom: 5px; }
+        code { background: #0f0f1a; padding: 2px 6px; border-radius: 3px; color: #00ff88; }
+        pre { background: #0f0f1a; padding: 15px; border-radius: 8px; overflow-x: auto; border: 1px solid #333; }
+        .note { background: #2a2a3a; padding: 10px; border-left: 3px solid #00ff88; margin: 10px 0; }
+        .warn { background: #3a2a2a; padding: 10px; border-left: 3px solid #ff4444; margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h1>cpcp Phase 2 Deployment</h1>
+    <p>File transfer for MAYTON Pro2 dongle</p>
+
+    <h2>Device Access</h2>
+    <div class="note">
+        <strong>Bind shell:</strong> <code>nc 192.168.1.101 4444</code><br>
+        <strong>Device has:</strong> Busybox httpd with CGI on port 80<br>
+        <strong>No SSH/wget/nc on device</strong> - must use SWU package method
+    </div>
+
+    <h2>Transfer Method: SWU Package</h2>
+    <div class="warn">
+        <strong>Important:</strong> There is NO upload.cgi endpoint. Files must be transferred via SWU firmware packages.
+    </div>
+
+    <p>The device accepts SWU (Software Update) packages via the firmware update CGI endpoint. SWU packages are:</p>
+    <ul>
+        <li>4-byte magic header: <code>0xAA55A55A</code></li>
+        <li>CPIO archive containing <code>sw-description</code> + payload files</li>
+        <li>Scripts defined in sw-description run as root during "update"</li>
+    </ul>
+
+    <h2>Build SWU Package</h2>
+    <pre>
+# From Kali box with compiled binary
+cd /home/nigel/autopro/cpcp
+
+# Build the SWU deployment package
+./scripts/build-swu.sh ./cpcp ./dist/cpcp-deploy.swu
+
+# Or from Mac (if binary was copied)
+cd <repo-root>/cpcp
+./scripts/build-swu.sh ./cpcp-arm32 ./dist/cpcp-deploy.swu
+    </pre>
+
+    <h2>Deploy to Device</h2>
+    <p><strong>Step 1:</strong> Connect laptop to dongle hotspot (MAYTON_Pro2-3C48, password: 88888888)</p>
+
+    <p><strong>Step 2:</strong> Upload the SWU package:</p>
+    <pre>
+curl -X POST -F "file=@dist/cpcp-deploy.swu" \
+  "http://192.168.1.101/cgi-bin/index.cgi?id=upload"
+    </pre>
+
+    <p><strong>Step 3:</strong> The device will process the SWU and run deploy-cpcp.sh which:</p>
+    <ul>
+        <li>Extracts cpcp binary to /tmp/cpcp/</li>
+        <li>Extracts web files to /tmp/cpcp/www/</li>
+        <li>Kills lylinkapp (releases CarPlay resources)</li>
+        <li>Starts cpcp on port 8890</li>
+    </ul>
+
+    <h2>Verify It's Running</h2>
+    <pre>
+# From laptop browser or curl:
+curl http://192.168.1.101:8890/api/info
+
+# Web UI:
+http://192.168.1.101:8890
+
+# Check logs via bind shell:
+nc 192.168.1.101 4444
+cat /tmp/cpcp.log
+    </pre>
+
+    <h2>Alternative: Manual via Bind Shell</h2>
+    <p>If you can get files to the device another way (USB, etc.), run manually:</p>
+    <pre>
+nc 192.168.1.101 4444
+
+# On device:
+cd /tmp
+mkdir -p cpcp/www
+# ... transfer files somehow ...
+chmod +x cpcp/cpcp
+killall lylinkapp
+cd cpcp && ./cpcp -w ./www &
+    </pre>
+
+    <h2>Test Capture (Phase 2 Features)</h2>
+    <pre>
+# Start screen capture
+curl -X POST http://192.168.1.101:8890/api/capture/screen \
+  -d '{"action":"start"}'
+
+# Check status
+curl http://192.168.1.101:8890/api/capture/status
+
+# Stop capture
+curl -X POST http://192.168.1.101:8890/api/capture/screen \
+  -d '{"action":"stop"}'
+
+# Check events log (via bind shell)
+nc 192.168.1.101 4444
+cat /tmp/cpcp_events.log
+    </pre>
+
+    <h2>Restore Normal CarPlay</h2>
+    <div class="warn">Run this to go back to stock behavior</div>
+    <pre>
+nc 192.168.1.101 4444
+killall cpcp
+/tmp/spinor/app/lylinkapp &
+    </pre>
+
+    <h2>Troubleshooting</h2>
+    <ul>
+        <li><code>curl: (7) Failed to connect</code> - Not connected to dongle hotspot, or wrong IP</li>
+        <li><code>SWU upload failed</code> - Check magic bytes and CPIO format</li>
+        <li><code>Permission denied</code> - Run <code>chmod +x cpcp</code></li>
+        <li><code>Library not found</code> - libcarplay.so should be at <code>/tmp/spinor/app/libcarplay.so</code></li>
+        <li><code>Port 8890 not responding</code> - cpcp may have crashed, check /tmp/cpcp.log</li>
+    </ul>
+
+    <h2>Files Location</h2>
+    <pre>
+Kali Box:
+  /home/nigel/autopro/cpcp/cpcp           (ARM32 binary)
+  /home/nigel/autopro/cpcp/dist/          (packaged builds)
+
+Local Mac:
+  <repo-root>/cpcp/cpcp-arm32
+  <repo-root>/cpcp/dist/
+    </pre>
+
+</body>
+</html>

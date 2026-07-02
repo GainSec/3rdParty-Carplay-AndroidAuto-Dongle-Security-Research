@@ -1,0 +1,7 @@
+Bluetooth monitor ver 5.84
+btmon[2689493]: = Note: Linux version 6.12.25-amd64 (x86_64)           0.566236
+btmon[2689493]: = Note: Bluetooth subsystem version 2.22               0.566237
+= New Index: CC:28:AA:64:11:6A (Primary,USB,hci0)                      0.566238
+= Open Index: CC:28:AA:64:11:6A                                        0.566238
+= Index Info: CC:28:AA:64:11:6A (Realtek Semiconductor Corporation)    0.566239
+bluetoothd[2686613]: @ MGMT Open.. (privileged) version 1.23  {0x0001} 0.566239

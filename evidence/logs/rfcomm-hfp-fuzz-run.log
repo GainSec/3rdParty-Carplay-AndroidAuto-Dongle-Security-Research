@@ -1,0 +1,6 @@
+[2026-01-11T06:44:10.372086+00:00] === HFP Targeted Fuzz with USB Crash Detection ===
+[2026-01-11T06:44:10.372199+00:00] Target: 14:85:54:03:1F:B7 CH 7
+[2026-01-11T06:44:10.372235+00:00] USB device: 05ac:12a8
+[2026-01-11T06:44:10.380587+00:00] USB device present: Device 033
+[2026-01-11T06:44:10.380690+00:00] Generated 52 payloads
+[2026-01-11T06:44:13.984709+00:00] Initial connection failed!

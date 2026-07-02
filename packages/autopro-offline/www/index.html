@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=0,maximum-scale=1">
+    <meta http-equiv="pragma" content="no-cache">
+    <meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
+    <title>CarPlay Control</title>
+    <link rel="stylesheet" href="css/weui.min.css">
+    <link rel="stylesheet" href="css/cpctl.css">
+</head>
+<body ontouchstart>
+<div class="container">
+    <!-- Header -->
+    <div class="cpctl-header">
+        <span class="cpctl-title">CARPLAY CONTROL</span>
+        <span class="cpctl-status" id="status-indicator">
+            <span class="status-dot disconnected" id="status-dot"></span>
+            <span id="status-text">Disconnected</span>
+        </span>
+    </div>
+
+    <!-- Touch Pad -->
+    <div class="cpctl-section">
+        <div class="cpctl-touchpad" id="touchpad">
+            <div class="touchpad-label">Touch Pad</div>
+            <div class="touchpad-hint">Tap, swipe, or multi-touch</div>
+            <div class="touch-indicator" id="touch-indicator"></div>
+        </div>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="cpctl-section">
+        <div class="cpctl-buttons">
+            <button class="cpctl-btn cpctl-btn-primary" id="btn-siri">SIRI</button>
+            <button class="cpctl-btn cpctl-btn-default" id="btn-home">HOME</button>
+            <button class="cpctl-btn cpctl-btn-default" id="btn-back">BACK</button>
+        </div>
+    </div>
+
+    <!-- Media Controls -->
+    <div class="cpctl-section">
+        <div class="cpctl-media">
+            <button class="cpctl-btn cpctl-btn-media" id="btn-prev">&#x23EE;</button>
+            <button class="cpctl-btn cpctl-btn-media cpctl-btn-play" id="btn-playpause">&#x23EF;</button>
+            <button class="cpctl-btn cpctl-btn-media" id="btn-next">&#x23ED;</button>
+        </div>
+    </div>
+
+    <!-- Volume Control -->
+    <div class="cpctl-section">
+        <div class="cpctl-volume">
+            <span class="volume-label">VOL</span>
+            <input type="range" min="0" max="100" value="50" class="cpctl-slider" id="volume-slider">
+            <span class="volume-value" id="volume-value">50</span>
+        </div>
+    </div>
+
+    <!-- Knob Control -->
+    <div class="cpctl-section">
+        <div class="cpctl-knob-section">
+            <span class="knob-label">KNOB</span>
+            <button class="cpctl-btn cpctl-btn-knob" id="btn-knob-left">&#x25C0;</button>
+            <button class="cpctl-btn cpctl-btn-knob" id="btn-knob-press">&#x25CF;</button>
+            <button class="cpctl-btn cpctl-btn-knob" id="btn-knob-right">&#x25B6;</button>
+        </div>
+    </div>
+
+    <!-- Phone Controls -->
+    <div class="cpctl-section">
+        <div class="cpctl-phone">
+            <span class="section-label">Phone</span>
+            <button class="cpctl-btn cpctl-btn-answer" id="btn-answer">Answer</button>
+            <button class="cpctl-btn cpctl-btn-hangup" id="btn-hangup">Hangup</button>
+        </div>
+    </div>
+
+    <!-- Session Controls -->
+    <div class="cpctl-section">
+        <div class="cpctl-session">
+            <span class="section-label">Session</span>
+            <button class="cpctl-btn cpctl-btn-default" id="btn-start">Start</button>
+            <button class="cpctl-btn cpctl-btn-default" id="btn-stop">Stop</button>
+            <button class="cpctl-btn cpctl-btn-default" id="btn-restart">Restart</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="cpctl-footer">
+        <p>cpctl v1.0 | Security Research</p>
+    </div>
+</div>
+
+<script src="js/cpctl.js"></script>
+</body>
+</html>

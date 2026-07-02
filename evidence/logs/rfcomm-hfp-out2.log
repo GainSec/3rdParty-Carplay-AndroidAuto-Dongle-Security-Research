@@ -1,0 +1,72 @@
+[2026-01-11T06:52:17.450826+00:00] === HFP Targeted Fuzz with USB Crash Detection ===
+[2026-01-11T06:52:17.450946+00:00] Target: 14:85:54:03:1F:B7 CH 7
+[2026-01-11T06:52:17.450985+00:00] USB device: 05ac:12a8
+[2026-01-11T06:52:17.460289+00:00] USB device present: Device 034
+[2026-01-11T06:52:17.460403+00:00] Generated 52 payloads
+[2026-01-11T06:52:18.813847+00:00] [0] 'basic AT': sent 4/4 bytes
+[2026-01-11T06:52:18.914169+00:00] [0] recv: b'AT+BRSF=0\n\n'
+[2026-01-11T06:52:18.941608+00:00] [1] 'features query': sent 11/11 bytes
+[2026-01-11T06:52:19.139611+00:00] [2] 'indicator query': sent 10/10 bytes
+[2026-01-11T06:52:19.266506+00:00] [3] 'indicator test': sent 11/11 bytes
+[2026-01-11T06:52:19.392785+00:00] [4] 'enable indicators': sent 17/17 bytes
+[2026-01-11T06:52:19.518981+00:00] [5] 'call hold test': sent 11/11 bytes
+[2026-01-11T06:52:19.645464+00:00] [6] 'caller ID enable': sent 11/11 bytes
+[2026-01-11T06:52:19.771673+00:00] [7] 'speaker volume': sent 11/11 bytes
+[2026-01-11T06:52:19.897809+00:00] [8] 'mic volume': sent 11/11 bytes
+[2026-01-11T06:52:20.024028+00:00] [9] 'truncated cmd': sent 5/5 bytes
+[2026-01-11T06:52:20.228031+00:00] [10] 'missing param': sent 10/10 bytes
+[2026-01-11T06:52:20.354074+00:00] [11] 'negative param': sent 12/12 bytes
+[2026-01-11T06:52:20.480837+00:00] [12] 'huge number': sent 30/30 bytes
+[2026-01-11T06:52:20.607673+00:00] [13] 'string instead of int': sent 14/14 bytes
+[2026-01-11T06:52:20.734748+00:00] [14] 'long cmd name': sent 105/105 bytes
+[2026-01-11T06:52:20.863078+00:00] [15] 'very long cmd name': sent 505/505 bytes
+[2026-01-11T06:52:20.988704+00:00] [16] '1K cmd name': sent 1005/1005 bytes
+[2026-01-11T06:52:21.115282+00:00] [17] '100 digit number': sent 110/110 bytes
+[2026-01-11T06:52:21.336079+00:00] [18] '500 digit number': sent 510/510 bytes
+[2026-01-11T06:52:21.462485+00:00] [19] 'format %n': sent 18/18 bytes
+[2026-01-11T06:52:21.588465+00:00] [20] 'format %s': sent 18/18 bytes
+[2026-01-11T06:52:21.714866+00:00] [21] 'format %x': sent 18/18 bytes
+[2026-01-11T06:52:21.840829+00:00] [22] 'many %n': sent 110/110 bytes
+[2026-01-11T06:52:21.967389+00:00] [23] 'null in param': sent 12/12 bytes
+[2026-01-11T06:52:22.093061+00:00] [24] 'null after AT': sent 12/12 bytes
+[2026-01-11T06:52:22.218541+00:00] [25] 'null prefix': sent 12/12 bytes
+[2026-01-11T06:52:22.427700+00:00] [26] 'null suffix': sent 120/120 bytes
+[2026-01-11T06:52:22.545385+00:00] [27] 'no CRLF': sent 9/9 bytes
+[2026-01-11T06:52:22.660121+00:00] [28] 'CR only': sent 10/10 bytes
+[2026-01-11T06:52:22.786350+00:00] [29] 'LF only': sent 10/10 bytes
+[2026-01-11T06:52:22.912459+00:00] [30] 'repeated cmd': sent 220/1100 bytes
+[2026-01-11T06:52:23.039174+00:00] [31] '0xFF sled 64': sent 64/64 bytes
+[2026-01-11T06:52:23.165534+00:00] [32] '0xFF sled 256': sent 256/256 bytes
+[2026-01-11T06:52:23.291935+00:00] [33] '0xFF sled 1K': sent 1024/1024 bytes
+[2026-01-11T06:52:23.417794+00:00] [34] 'null sled 64': ERROR - [Errno 5] Input/output error
+[2026-01-11T06:52:27.484421+00:00] [35] 'null sled 256': sent 256/256 bytes
+[2026-01-11T06:52:27.584853+00:00] [35] recv: b'AT+BRSF=0\n\n'
+[2026-01-11T06:52:27.610984+00:00] [36] 'null sled 1K': sent 1024/1024 bytes
+[2026-01-11T06:52:27.738606+00:00] [37] 'byte range': ERROR - [Errno 5] Input/output error
+[2026-01-11T06:52:31.400798+00:00] [38] 'random 64': sent 64/64 bytes
+[2026-01-11T06:52:31.501120+00:00] [38] recv: b'AT+BRSF=0\n\n'
+[2026-01-11T06:52:31.527016+00:00] [39] 'random 256': sent 256/256 bytes
+[2026-01-11T06:52:31.653295+00:00] [40] 'random 1K': sent 1024/1024 bytes
+[2026-01-11T06:52:31.780464+00:00] [41] 'random 4K': sent 2687/4096 bytes
+[2026-01-11T06:52:31.907022+00:00] [42] 'random 8K': sent 3350/8192 bytes
+[2026-01-11T06:52:32.033438+00:00] [43] 'A*1024': sent 1024/1024 bytes
+[2026-01-11T06:52:32.158918+00:00] [44] 'A*4096': ERROR - [Errno 5] Input/output error
+[2026-01-11T06:52:35.319238+00:00] [45] 'A*8192': sent 8192/8192 bytes
+[2026-01-11T06:52:35.446468+00:00] [46] 'A*16384': ERROR - [Errno 5] Input/output error
+[2026-01-11T06:52:39.211801+00:00] [47] 'huge AT param': sent 4106/4106 bytes
+[2026-01-11T06:52:39.340721+00:00] [48] '64 bytes (triggered before)': ERROR - [Errno 5] Input/output error
+[2026-01-11T06:52:43.105669+00:00] [49] '4096 bytes (triggered before)': sent 4096/4096 bytes
+[2026-01-11T06:52:43.232026+00:00] [50] '11 bytes CIND (triggered before)': ERROR - [Errno 5] Input/output error
+[2026-01-11T06:52:46.996637+00:00] [51] '4 bytes (triggered before)': sent 4/4 bytes
+[2026-01-11T06:52:47.097035+00:00] [51] recv: b'AT+BRSF=0\n\n'
+[2026-01-11T06:52:47.300732+00:00] === SUMMARY ===
+[2026-01-11T06:52:47.300967+00:00] Total payloads: 52
+[2026-01-11T06:52:47.301078+00:00] I/O errors: 6
+[2026-01-11T06:52:47.301169+00:00] Confirmed crashes (USB): 0
+[2026-01-11T06:52:47.301257+00:00] I/O ERROR DETAILS:
+[2026-01-11T06:52:47.301345+00:00]   [34] 'null sled 64': [Errno 5] Input/output error
+[2026-01-11T06:52:47.301435+00:00]   [37] 'byte range': [Errno 5] Input/output error
+[2026-01-11T06:52:47.301519+00:00]   [44] 'A*4096': [Errno 5] Input/output error
+[2026-01-11T06:52:47.301601+00:00]   [46] 'A*16384': [Errno 5] Input/output error
+[2026-01-11T06:52:47.301681+00:00]   [48] '64 bytes (triggered before)': [Errno 5] Input/output error
+[2026-01-11T06:52:47.301761+00:00]   [50] '11 bytes CIND (triggered before)': [Errno 5] Input/output error

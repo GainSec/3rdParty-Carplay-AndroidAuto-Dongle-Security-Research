@@ -1,0 +1,109 @@
+Browsing 14:85:54:03:1F:B7 ...
+Service RecHandle: 0x10000
+Service Class ID List:
+  "PnP Information" (0x1200)
+Profile Descriptor List:
+  "PnP Information" (0x1200)
+    Version: 0x0103
+
+Browsing 14:85:54:03:1F:B7 ...
+Service Search failed: Invalid argument
+Service Name: Generic Access Profile
+Service Provider: BlueZ
+Service RecHandle: 0x10001
+Service Class ID List:
+  "Generic Access" (0x1800)
+Protocol Descriptor List:
+  "L2CAP" (0x0100)
+    PSM: 31
+  "ATT" (0x0007)
+    uint16: 0x0001
+    uint16: 0x0007
+
+Service Name: Generic Attribute Profile
+Service Provider: BlueZ
+Service RecHandle: 0x10002
+Service Class ID List:
+  "Generic Attribute" (0x1801)
+Protocol Descriptor List:
+  "L2CAP" (0x0100)
+    PSM: 31
+  "ATT" (0x0007)
+    uint16: 0x0008
+    uint16: 0x0011
+
+Service Name: Device Information
+Service Provider: BlueZ
+Service RecHandle: 0x10003
+Service Class ID List:
+  "" (0x180a)
+Protocol Descriptor List:
+  "L2CAP" (0x0100)
+    PSM: 31
+  "ATT" (0x0007)
+    uint16: 0x0012
+    uint16: 0x0014
+
+Service Name: Wireless iAP
+Service RecHandle: 0x10004
+Service Class ID List:
+  UUID 128: d31fbf50-5d57-2797-a240-41cd484388ec
+Protocol Descriptor List:
+  "L2CAP" (0x0100)
+  "RFCOMM" (0x0003)
+    Channel: 1
+Language Base Attr List:
+  code_ISO639: 0x656e
+  encoding:    0x6a
+  base_offset: 0x100
+  code_ISO639: 0x6672
+  encoding:    0x6a
+  base_offset: 0x110
+  code_ISO639: 0x6465
+  encoding:    0x6a
+  base_offset: 0x120
+  code_ISO639: 0x6a61
+  encoding:    0x6a
+  base_offset: 0x130
+Profile Descriptor List:
+  "Serial Port" (0x1101)
+    Version: 0x0100
+
+Service Name: Wireless Android Auto
+Service RecHandle: 0x10005
+Service Class ID List:
+  UUID 128: 4de17a00-52cb-11e6-bdf4-0800200c9a66
+Protocol Descriptor List:
+  "L2CAP" (0x0100)
+  "RFCOMM" (0x0003)
+    Channel: 2
+Language Base Attr List:
+  code_ISO639: 0x656e
+  encoding:    0x6a
+  base_offset: 0x100
+  code_ISO639: 0x6672
+  encoding:    0x6a
+  base_offset: 0x110
+  code_ISO639: 0x6465
+  encoding:    0x6a
+  base_offset: 0x120
+  code_ISO639: 0x6a61
+  encoding:    0x6a
+  base_offset: 0x130
+Profile Descriptor List:
+  "Serial Port" (0x1101)
+    Version: 0x0100
+
+Service Name: Hands-Free unit
+Service RecHandle: 0x10006
+Service Class ID List:
+  "Handsfree" (0x111e)
+  "Generic Audio" (0x1203)
+Protocol Descriptor List:
+  "L2CAP" (0x0100)
+  "RFCOMM" (0x0003)
+    Channel: 7
+Profile Descriptor List:
+  "Handsfree" (0x111e)
+    Version: 0x0107
+

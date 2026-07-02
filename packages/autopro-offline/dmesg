@@ -1,0 +1,450 @@
+  20.306735] rtk_btcoex: handle_l2cap_discon_req: handle 0x0002, dcid 0x0041, scid 0xf810, dir 0
+[   20.345387] rtk_btcoex: l2cap op 3, len 20, out 0
+[   20.345478] rtk_btcoex: RX l2cap conn rsp, hndl 0x0002, dcid 0xf708, scid 0x0040, result 0x0000
+[   21.025661] rtk_btcoex: io capability request
+[   23.007104] rtk_btcoex: l2cap op 6, len 16, out 1
+[   23.007141] rtk_btcoex: TX l2cap disconn req, hndl 0x0002, dcid 0xf708, scid 0x0040
+[   23.007147] rtk_btcoex: handle_l2cap_discon_req: handle 0x0002, dcid 0xf708, scid 0x0040, dir 1
+[   33.166479] rtk_btcoex: link key notify
+[   33.205420] rtk_btcoex: l2cap op 2, len 16, out 1
+[   33.205457] rtk_btcoex: TX l2cap conn req, hndl 0x0002, PSM 0x0003, scid 0x0041
+[   33.442867] rtk_btcoex: l2cap op 3, len 20, out 0
+[   33.442957] rtk_btcoex: RX l2cap conn rsp, hndl 0x0002, dcid 0xf908, scid 0x0041, result 0x0000
+[   33.442962] rtk_btcoex: l2cap connection success, update connection
+[   33.442967] rtk_btcoex: update_profile_connection: is_add 1, profile_index 3
+[   33.442972] rtk_btcoex: update_profile_connection: btrtl_coex.profile_bitmap 0x08
+[   33.442976] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[0] = 0
+[   33.442979] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[1] = 0
+[   33.442982] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[2] = 0
+[   33.442985] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[3] = 1
+[   33.442988] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[4] = 0
+[   33.442992] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[5] = 0
+[   33.442995] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[6] = 0
+[   33.442998] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[7] = 0
+[   33.443003] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[   33.443005] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[   33.443008] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0002
+[   33.443011] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[   33.443014] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x00
+[   33.443019] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[   33.519472] rtk_btcoex: l2cap op 2, len 16, out 1
+[   33.519790] rtk_btcoex: TX l2cap conn req, hndl 0x0002, PSM 0x0001, scid 0x0040
+[   33.519795] rtk_btcoex: PSM(0x0001) do not need parse
+[   33.525135] rtk_btcoex: l2cap op 3, len 20, out 0
+[   33.525284] rtk_btcoex: RX l2cap conn rsp, hndl 0x0002, dcid 0xfa10, scid 0x0040, result 0x0000
+[   34.298862] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.304252] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.309633] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.314973] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.320307] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.325642] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.330973] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.336303] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.341643] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.346969] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.352326] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.357697] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.363059] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.368393] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.373725] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.379050] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.384380] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.389704] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.395031] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.400356] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   34.485283] rtk_btcoex: count_pan_packet_timeout: pan_packet_count 72
+[   34.485290] rtk_btcoex: timeout_handler: pan idle->busy!
+[   34.485295] rtk_btcoex: update_profile_state: btrtl_coex.profie_bitmap = 8
+[   34.485298] rtk_btcoex: update_profile_state: btrtl_coex.profile_status = 8
+[   34.485303] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[   34.485306] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[   34.485309] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0002
+[   34.485312] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[   34.485315] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x08
+[   34.485323] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[   35.525251] rtk_btcoex: count_pan_packet_timeout: pan_packet_count 7
+[   36.005969] rtk_btcoex: l2cap op 6, len 16, out 1
+[   36.006087] rtk_btcoex: TX l2cap disconn req, hndl 0x0002, dcid 0xfa10, scid 0x0040
+[   36.006095] rtk_btcoex: handle_l2cap_discon_req: handle 0x0002, dcid 0xfa10, scid 0x0040, dir 1
+[   36.565278] rtk_btcoex: count_pan_packet_timeout: pan_packet_count 5
+[   37.605255] rtk_btcoex: count_pan_packet_timeout: pan busy->idle!
+[   37.605266] rtk_btcoex: update_profile_state: btrtl_coex.profie_bitmap = 8
+[   37.605269] rtk_btcoex: update_profile_state: btrtl_coex.profile_status = 0
+[   37.605274] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[   37.605277] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[   37.605280] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0002
+[   37.605283] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[   37.605286] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x00
+[   37.605294] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[   37.668787] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.674135] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.679472] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.684800] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.690134] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.695448] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.700782] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.706131] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.711486] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.716833] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.722190] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.727851] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.733210] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.738557] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.743886] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.749211] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.754533] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.759860] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.765187] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   37.770514] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.048927] rtk_btcoex: l2cap op 6, len 16, out 1
+[   38.048977] rtk_btcoex: TX l2cap disconn req, hndl 0x0002, dcid 0xf908, scid 0x0041
+[   38.048984] rtk_btcoex: handle_l2cap_discon_req: handle 0x0002, dcid 0xf908, scid 0x0041, dir 1
+[   38.048989] rtk_btcoex: update_profile_connection: is_add 0, profile_index 3
+[   38.048994] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[3] = 0
+[   38.048999] rtk_btcoex: update_profile_connection: btrtl_coex.profile_bitmap 0x00
+[   38.049002] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[0] = 0
+[   38.049005] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[1] = 0
+[   38.049008] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[2] = 0
+[   38.049012] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[3] = 0
+[   38.049015] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[4] = 0
+[   38.049018] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[5] = 0
+[   38.049021] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[6] = 0
+[   38.049024] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[7] = 0
+[   38.049029] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 2
+[   38.049032] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 0
+[   38.049036] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x00
+[   38.049040] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[   38.049049] rtk_btcoex: Delete profile: hndl 0x0002, psm 0x0003, dcid 0xf908, scid 0x0041
+[   38.128623] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.134006] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.139832] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.145587] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.150987] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.156413] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.161815] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.167217] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.172596] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.177938] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.183273] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.188622] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.194007] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.199398] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.204762] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.210130] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.215496] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.220828] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.226206] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   38.366393] [iap] usb iapread int
+[   38.378393] [iap] usb iapread int
+[   38.382382] [iap] usb iapread int
+[   38.514376] [iap] usb iapread int
+[   39.200482] rtk_btcoex: disconn cmpl evt: status 0x00, handle 0002, reason 0x13
+[   39.200488] rtk_btcoex: process disconn complete event.
+[   73.611342] TCP: too many orphaned sockets
+[   73.611437] TCP: too many orphaned sockets
+[   73.611517] TCP: too many orphaned sockets
+[   77.671897] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x10)
+[   77.677213] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x10)
+[   78.225680] rtk_btcoex: hci accept conn req
+[   78.253616] rtk_btcoex: connected, handle 0003, status 0x00
+[   78.253621] rtk_btcoex: Page success
+[   78.335131] rtk_btcoex: l2cap op 2, len 16, out 0
+[   78.335197] rtk_btcoex: l2cap op 3, len 20, out 1
+[   78.335289] rtk_btcoex: RX l2cap conn req, hndl 0x0003, PSM 0x0001, scid 0xfb08
+[   78.335294] rtk_btcoex: PSM(0x0001) do not need parse
+[   78.335300] rtk_btcoex: TX l2cap conn rsp, hndl 0x0003, dcid 0x0040, scid 0xfb08, result 0x0000
+[   78.481357] rtk_btcoex: l2cap op 6, len 16, out 0
+[   78.481598] rtk_btcoex: RX l2cap disconn req, hndl 0x0003, dcid 0x0040, scid 0xfb08
+[   78.481606] rtk_btcoex: handle_l2cap_discon_req: handle 0x0003, dcid 0x0040, scid 0xfb08, dir 0
+[   78.605132] rtk_btcoex: l2cap op 2, len 16, out 0
+[   78.605216] rtk_btcoex: l2cap op 3, len 20, out 1
+[   78.605314] rtk_btcoex: RX l2cap conn req, hndl 0x0003, PSM 0x0003, scid 0xfc08
+[   78.605324] rtk_btcoex: TX l2cap conn rsp, hndl 0x0003, dcid 0x0040, scid 0xfc08, result 0x0000
+[   78.605327] rtk_btcoex: l2cap connection success, update connection
+[   78.605332] rtk_btcoex: update_profile_connection: is_add 1, profile_index 3
+[   78.605337] rtk_btcoex: update_profile_connection: btrtl_coex.profile_bitmap 0x08
+[   78.605340] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[0] = 0
+[   78.605343] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[1] = 0
+[   78.605346] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[2] = 0
+[   78.605350] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[3] = 1
+[   78.605353] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[4] = 0
+[   78.605356] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[5] = 0
+[   78.605359] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[6] = 0
+[   78.605362] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[7] = 0
+[   78.605366] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[   78.605369] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[   78.605372] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0003
+[   78.605375] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[   78.605378] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x00
+[   78.605383] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[   78.711395] rtk_btcoex: l2cap op 2, len 16, out 0
+[   78.711500] rtk_btcoex: l2cap op 3, len 20, out 1
+[   78.711562] rtk_btcoex: RX l2cap conn req, hndl 0x0003, PSM 0x001f, scid 0xfd10
+[   78.711572] rtk_btcoex: TX l2cap conn rsp, hndl 0x0003, dcid 0x0041, scid 0xfd10, result 0x0000
+[   78.711574] rtk_btcoex: l2cap connection success, update connection
+[   78.711580] rtk_btcoex: update_profile_connection: is_add 1, profile_index 3
+[   78.711584] rtk_btcoex: update_profile_connection: btrtl_coex.profile_bitmap 0x08
+[   78.711588] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[0] = 0
+[   78.711591] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[1] = 0
+[   78.711594] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[2] = 0
+[   78.711601] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[3] = 2
+[   78.711605] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[4] = 0
+[   78.711608] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[5] = 0
+[   78.711611] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[6] = 0
+[   78.711614] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[7] = 0
+[   78.779420] rtk_btcoex: l2cap op 2, len 16, out 1
+[   78.779714] rtk_btcoex: TX l2cap conn req, hndl 0x0003, PSM 0x0001, scid 0x0042
+[   78.779720] rtk_btcoex: PSM(0x0001) do not need parse
+[   78.787965] rtk_btcoex: l2cap op 3, len 20, out 0
+[   78.788043] rtk_btcoex: RX l2cap conn rsp, hndl 0x0003, dcid 0xfe11, scid 0x0042, result 0x0000
+[   79.685249] rtk_btcoex: count_pan_packet_timeout: pan_packet_count 114
+[   79.685257] rtk_btcoex: timeout_handler: pan idle->busy!
+[   79.685262] rtk_btcoex: update_profile_state: btrtl_coex.profie_bitmap = 8
+[   79.685264] rtk_btcoex: update_profile_state: btrtl_coex.profile_status = 8
+[   79.685271] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[   79.685273] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[   79.685276] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0003
+[   79.685279] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[   79.685282] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x08
+[   79.685290] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[   79.699865] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.705206] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.710746] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.716131] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.721482] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.726829] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.732162] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.737496] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.742822] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.748150] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.753478] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.758804] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.764131] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.769457] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.774783] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.780108] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.785447] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.790788] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.796119] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   79.801447] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[   80.725259] rtk_btcoex: count_pan_packet_timeout: pan_packet_count 19
+[   81.006845] rtk_btcoex: l2cap op 6, len 16, out 1
+[   81.006882] rtk_btcoex: TX l2cap disconn req, hndl 0x0003, dcid 0xfe11, scid 0x0042
+[   81.006888] rtk_btcoex: handle_l2cap_discon_req: handle 0x0003, dcid 0xfe11, scid 0x0042, dir 1
+[   81.765247] rtk_btcoex: count_pan_packet_timeout: pan busy->idle!
+[   81.765259] rtk_btcoex: update_profile_state: btrtl_coex.profie_bitmap = 8
+[   81.765262] rtk_btcoex: update_profile_state: btrtl_coex.profile_status = 0
+[   81.765267] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[   81.765270] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[   81.765273] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0003
+[   81.765276] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[   81.765279] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x00
+[   81.765286] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[   97.466781] rtk_btcoex: disconn cmpl evt: status 0x00, handle 0003, reason 0x13
+[   97.466788] rtk_btcoex: process disconn complete event.
+[   97.466794] rtk_btcoex: hci disconn, hndl 3, psm 3, dcid fc08, scid 40, profile 3
+[   97.466800] rtk_btcoex: disconn_profile: profile_ref[3] 1
+[   97.466806] rtk_btcoex: Delete profile: hndl 0x0003, psm 0x0003, dci[  233.995117] [iap] usb iapread int
+[  238.441964] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x10)
+[  238.447298] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x10)
+[  251.419891] rtk_btcoex: hci accept conn req
+[  251.434176] rtk_btcoex: connected, handle 0003, status 0x00
+[  251.434182] rtk_btcoex: Page success
+[  251.494607] rtk_btcoex: l2cap op 2, len 16, out 0
+[  251.494698] rtk_btcoex: l2cap op 3, len 20, out 1
+[  251.494756] rtk_btcoex: RX l2cap conn req, hndl 0x0003, PSM 0x0001, scid 0x0a08
+[  251.494760] rtk_btcoex: PSM(0x0001) do not need parse
+[  251.494766] rtk_btcoex: TX l2cap conn rsp, hndl 0x0003, dcid 0x0040, scid 0x0a08, result 0x0000
+[  251.610677] rtk_btcoex: l2cap op 6, len 16, out 0
+[  251.610961] rtk_btcoex: RX l2cap disconn req, hndl 0x0003, dcid 0x0040, scid 0x0a08
+[  251.610970] rtk_btcoex: handle_l2cap_discon_req: handle 0x0003, dcid 0x0040, scid 0x0a08, dir 0
+[  251.714502] rtk_btcoex: l2cap op 2, len 16, out 0
+[  251.714584] rtk_btcoex: l2cap op 3, len 20, out 1
+[  251.714643] rtk_btcoex: RX l2cap conn req, hndl 0x0003, PSM 0x0003, scid 0x0b08
+[  251.714652] rtk_btcoex: TX l2cap conn rsp, hndl 0x0003, dcid 0x0040, scid 0x0b08, result 0x0000
+[  251.714655] rtk_btcoex: l2cap connection success, update connection
+[  251.714661] rtk_btcoex: update_profile_connection: is_add 1, profile_index 3
+[  251.714666] rtk_btcoex: update_profile_connection: btrtl_coex.profile_bitmap 0x08
+[  251.714670] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[0] = 0
+[  251.714673] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[1] = 0
+[  251.714676] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[2] = 0
+[  251.714679] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[3] = 1
+[  251.714682] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[4] = 0
+[  251.714686] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[5] = 0
+[  251.714689] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[6] = 0
+[  251.714692] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[7] = 0
+[  251.714696] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[  251.714699] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[  251.714702] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0003
+[  251.714705] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[  251.714708] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x00
+[  251.714713] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[  251.756924] rtk_btcoex: l2cap op 2, len 16, out 0
+[  251.756988] rtk_btcoex: l2cap op 3, len 20, out 1
+[  251.757038] rtk_btcoex: RX l2cap conn req, hndl 0x0003, PSM 0x001f, scid 0x0c10
+[  251.757048] rtk_btcoex: TX l2cap conn rsp, hndl 0x0003, dcid 0x0041, scid 0x0c10, result 0x0000
+[  251.757050] rtk_btcoex: l2cap connection success, update connection
+[  251.757055] rtk_btcoex: update_profile_connection: is_add 1, profile_index 3
+[  251.757060] rtk_btcoex: update_profile_connection: btrtl_coex.profile_bitmap 0x08
+[  251.757063] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[0] = 0
+[  251.757067] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[1] = 0
+[  251.757070] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[2] = 0
+[  251.757073] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[3] = 2
+[  251.757076] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[4] = 0
+[  251.757079] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[5] = 0
+[  251.757083] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[6] = 0
+[  251.757086] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[7] = 0
+[  251.897287] rtk_btcoex: l2cap op 2, len 16, out 1
+[  251.898002] rtk_btcoex: TX l2cap conn req, hndl 0x0003, PSM 0x0001, scid 0x0042
+[  251.898009] rtk_btcoex: PSM(0x0001) do not need parse
+[  251.909590] rtk_btcoex: l2cap op 3, len 20, out 0
+[  251.909667] rtk_btcoex: RX l2cap conn rsp, hndl 0x0003, dcid 0x0d11, scid 0x0042, result 0x0000
+[  252.724509] rtk_btcoex: count_pan_packet_timeout: pan_packet_count 126
+[  252.724517] rtk_btcoex: timeout_handler: pan idle->busy!
+[  252.724522] rtk_btcoex: update_profile_state: btrtl_coex.profie_bitmap = 8
+[  252.724524] rtk_btcoex: update_profile_state: btrtl_coex.profile_status = 8
+[  252.724529] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[  252.724533] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[  252.724535] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0003
+[  252.724538] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[  252.724541] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x08
+[  252.724548] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[  252.888857] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.894220] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.899618] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.905033] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.910391] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.915745] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.921107] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.926472] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.931819] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.937203] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.942609] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.948249] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.953641] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.959032] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.964398] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.969759] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.975128] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.980505] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.985878] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  253.764498] rtk_btcoex: count_pan_packet_timeout: pan_packet_count 41
+[  254.804500] rtk_btcoex: count_pan_packet_timeout: pan busy->idle!
+[  254.804512] rtk_btcoex: update_profile_state: btrtl_coex.profie_bitmap = 8
+[  254.804516] rtk_btcoex: update_profile_state: btrtl_coex.profile_status = 0
+[  254.804521] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[  254.804523] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[  254.804527] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0003
+[  254.804530] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[  254.804533] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x00
+[  254.804539] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[  255.005802] rtk_btcoex: l2cap op 6, len 16, out 1
+[  255.005839] rtk_btcoex: TX l2cap disconn req, hndl 0x0003, dcid 0x0d11, scid 0x0042
+[  255.005846] rtk_btcoex: handle_l2cap_discon_req: handle 0x0003, dcid 0x0d11, scid 0x0042, dir 1
+d 0xfc08, scid 0x0040
+[   97.466813] rtk_btcoex: hci disconn, hndl 3, psm 1f, dcid fd10, scid 41, profile 3
+[   97.466816] rtk_btcoex: disconn_profile: profile_ref[3] 0
+[   97.466821] rtk_btcoex: Delete profile: hndl 0x0003, psm 0x001f, dcid 0xfd10, scid 0x0041
+[   97.466827] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 2
+[   97.466830] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 0
+[   97.466833] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x00
+[   97.466838] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[   97.638927] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x10)
+[   97.644241] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x10)
+[  233.995117] [iap] usb iapread int
+[  238.441964] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x10)
+[  238.447298] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x10)
+[  251.419891] rtk_btcoex: hci accept conn req
+[  251.434176] rtk_btcoex: connected, handle 0003, status 0x00
+[  251.434182] rtk_btcoex: Page success
+[  251.494607] rtk_btcoex: l2cap op 2, len 16, out 0
+[  251.494698] rtk_btcoex: l2cap op 3, len 20, out 1
+[  251.494756] rtk_btcoex: RX l2cap conn req, hndl 0x0003, PSM 0x0001, scid 0x0a08
+[  251.494760] rtk_btcoex: PSM(0x0001) do not need parse
+[  251.494766] rtk_btcoex: TX l2cap conn rsp, hndl 0x0003, dcid 0x0040, scid 0x0a08, result 0x0000
+[  251.610677] rtk_btcoex: l2cap op 6, len 16, out 0
+[  251.610961] rtk_btcoex: RX l2cap disconn req, hndl 0x0003, dcid 0x0040, scid 0x0a08
+[  251.610970] rtk_btcoex: handle_l2cap_discon_req: handle 0x0003, dcid 0x0040, scid 0x0a08, dir 0
+[  251.714502] rtk_btcoex: l2cap op 2, len 16, out 0
+[  251.714584] rtk_btcoex: l2cap op 3, len 20, out 1
+[  251.714643] rtk_btcoex: RX l2cap conn req, hndl 0x0003, PSM 0x0003, scid 0x0b08
+[  251.714652] rtk_btcoex: TX l2cap conn rsp, hndl 0x0003, dcid 0x0040, scid 0x0b08, result 0x0000
+[  251.714655] rtk_btcoex: l2cap connection success, update connection
+[  251.714661] rtk_btcoex: update_profile_connection: is_add 1, profile_index 3
+[  251.714666] rtk_btcoex: update_profile_connection: btrtl_coex.profile_bitmap 0x08
+[  251.714670] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[0] = 0
+[  251.714673] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[1] = 0
+[  251.714676] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[2] = 0
+[  251.714679] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[3] = 1
+[  251.714682] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[4] = 0
+[  251.714686] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[5] = 0
+[  251.714689] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[6] = 0
+[  251.714692] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[7] = 0
+[  251.714696] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[  251.714699] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[  251.714702] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0003
+[  251.714705] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[  251.714708] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x00
+[  251.714713] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[  251.756924] rtk_btcoex: l2cap op 2, len 16, out 0
+[  251.756988] rtk_btcoex: l2cap op 3, len 20, out 1
+[  251.757038] rtk_btcoex: RX l2cap conn req, hndl 0x0003, PSM 0x001f, scid 0x0c10
+[  251.757048] rtk_btcoex: TX l2cap conn rsp, hndl 0x0003, dcid 0x0041, scid 0x0c10, result 0x0000
+[  251.757050] rtk_btcoex: l2cap connection success, update connection
+[  251.757055] rtk_btcoex: update_profile_connection: is_add 1, profile_index 3
+[  251.757060] rtk_btcoex: update_profile_connection: btrtl_coex.profile_bitmap 0x08
+[  251.757063] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[0] = 0
+[  251.757067] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[1] = 0
+[  251.757070] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[2] = 0
+[  251.757073] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[3] = 2
+[  251.757076] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[4] = 0
+[  251.757079] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[5] = 0
+[  251.757083] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[6] = 0
+[  251.757086] rtk_btcoex: update_profile_connection: btrtl_coex.profile_refcount[7] = 0
+[  251.897287] rtk_btcoex: l2cap op 2, len 16, out 1
+[  251.898002] rtk_btcoex: TX l2cap conn req, hndl 0x0003, PSM 0x0001, scid 0x0042
+[  251.898009] rtk_btcoex: PSM(0x0001) do not need parse
+[  251.909590] rtk_btcoex: l2cap op 3, len 20, out 0
+[  251.909667] rtk_btcoex: RX l2cap conn rsp, hndl 0x0003, dcid 0x0d11, scid 0x0042, result 0x0000
+[  252.724509] rtk_btcoex: count_pan_packet_timeout: pan_packet_count 126
+[  252.724517] rtk_btcoex: timeout_handler: pan idle->busy!
+[  252.724522] rtk_btcoex: update_profile_state: btrtl_coex.profie_bitmap = 8
+[  252.724524] rtk_btcoex: update_profile_state: btrtl_coex.profile_status = 8
+[  252.724529] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[  252.724533] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[  252.724535] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0003
+[  252.724538] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[  252.724541] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x08
+[  252.724548] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[  252.888857] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.894220] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.899618] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.905033] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.910391] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.915745] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.921107] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.926472] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.931819] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.937203] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.942609] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.948249] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.953641] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.959032] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.964398] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.969759] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.975128] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.980505] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  252.985878] sunxi_i2c_do_xfer()1939 - [i2c2] incomplete xfer (status: 0x20, dev addr: 0x11)
+[  253.764498] rtk_btcoex: count_pan_packet_timeout: pan_packet_count 41
+[  254.804500] rtk_btcoex: count_pan_packet_timeout: pan busy->idle!
+[  254.804512] rtk_btcoex: update_profile_state: btrtl_coex.profie_bitmap = 8
+[  254.804516] rtk_btcoex: update_profile_state: btrtl_coex.profile_status = 0
+[  254.804521] rtk_btcoex: rtk_notify_profileinfo_to_fw: BufferSize 5
+[  254.804523] rtk_btcoex: rtk_notify_profileinfo_to_fw: NumberOfHandles 1
+[  254.804527] rtk_btcoex: rtk_notify_profileinfo_to_fw: handle 0x0003
+[  254.804530] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_bitmap 0x08
+[  254.804533] rtk_btcoex: rtk_notify_profileinfo_to_fw: profile_status 0x00
+[  254.804539] rtk_btcoex: rtk_vendor_cmd_to_fw: opcode 0xfc19
+[  255.005802] rtk_btcoex: l2cap op 6, len 16, out 1
+[  255.005839] rtk_btcoex: TX l2cap disconn req, hndl 0x0003, dcid 0x0d11, scid 0x0042
+[  255.005846] rtk_btcoex: handle_l2cap_discon_req: handle 0x0003, dcid 0x0d11, scid 0x0042, dir 1

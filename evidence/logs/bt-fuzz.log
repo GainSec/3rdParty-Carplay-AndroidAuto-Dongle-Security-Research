@@ -1,0 +1,252 @@
+Bluetooth monitor ver 5.84
+btmon[2690104]: = Note: Linux version 6.12.25-amd64 (x86_64)           0.478376
+btmon[2690104]: = Note: Bluetooth subsystem version 2.22               0.478378
+= New Index: CC:28:AA:64:11:6A (Primary,USB,hci0)                      0.478378
+= Open Index: CC:28:AA:64:11:6A                                        0.478379
+= Index Info: CC:28:AA:64:11:6A (Realtek Semiconductor Corporation)    0.478379
+bluetoothd[2686613]: @ MGMT Open.. (privileged) version 1.23  {0x0001} 0.478380
+< ACL Data TX: Handle 2 flags 0x00 dlen 18                         #1 11.670616
+      Channel: 65 len 14 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 15 83 11 02 f0 07 00 f0 03 00 07 70        .............p  
+> HCI Event: Number of Completed Packets (0x13) plen 5             #2 11.676467
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> ACL Data RX: Handle 2 flags 0x02 dlen 18                         #3 11.703911
+      Channel: 65 len 14 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 15 81 11 02 e0 07 00 f0 03 00 07 aa        ..............  
+< ACL Data TX: Handle 2 flags 0x00 dlen 8                          #4 11.704042
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        0b 3f 01 59                                      .?.Y            
+> HCI Event: Number of Completed Packets (0x13) plen 5             #5 11.706457
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> ACL Data RX: Handle 2 flags 0x02 dlen 8                          #6 11.723930
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        0b 73 01 92                                      .s..            
+> ACL Data RX: Handle 2 flags 0x02 dlen 12                         #7 11.723935
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 09 e3 05 0b 8d aa                          ........        
+< ACL Data TX: Handle 2 flags 0x00 dlen 12                         #8 11.724071
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 09 e3 05 0b 8d 70                          .......p        
+< ACL Data TX: Handle 2 flags 0x00 dlen 12                         #9 11.724102
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 09 e1 05 0b 8d 70                          .......p        
+< ACL Data TX: Handle 2 flags 0x00 dlen 8                         #10 11.724506
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        0b 53 01 b8                                      .S..            
+< ACL Data TX: Handle 2 flags 0x00 dlen 18                        #11 11.724702
+      Channel: 65 len 14 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 15 83 11 04 f0 07 00 f0 03 00 07 70        .............p  
+> HCI Event: Number of Completed Packets (0x13) plen 5            #12 11.729450
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5            #13 11.731452
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5            #14 11.732457
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5            #15 11.733451
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> ACL Data RX: Handle 2 flags 0x02 dlen 12                        #16 11.739938
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 09 e1 05 0b 8d aa                          ........        
+> ACL Data RX: Handle 2 flags 0x02 dlen 9                         #17 11.739941
+      Channel: 65 len 5 [PSM 0 mode Basic (0x00)] {chan 65535}
+        09 ff 01 21 5c                                   ...!\           
+> ACL Data RX: Handle 2 flags 0x02 dlen 8                         #18 11.739941
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        0b 73 01 92                                      .s..            
+> ACL Data RX: Handle 2 flags 0x02 dlen 18                        #19 11.739942
+      Channel: 65 len 14 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 15 81 11 04 e0 07 00 f0 03 00 07 aa        ..............  
+< ACL Data TX: Handle 2 flags 0x00 dlen 8                         #20 11.740083
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        13 3f 01 96                                      .?..            
+> HCI Event: Number of Completed Packets (0x13) plen 5            #21 11.744451
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> ACL Data RX: Handle 2 flags 0x02 dlen 8                         #22 11.755931
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        13 73 01 5d                                      .s.]            
+> ACL Data RX: Handle 2 flags 0x02 dlen 12                        #23 11.755935
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 09 e3 05 13 8d aa                          ........        
+< ACL Data TX: Handle 2 flags 0x00 dlen 12                        #24 11.756058
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 09 e3 05 13 8d 70                          .......p        
+< ACL Data TX: Handle 2 flags 0x00 dlen 12                        #25 11.756106
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 09 e1 05 13 8d 70                          .......p        
+< ACL Data TX: Handle 2 flags 0x00 dlen 8                         #26 11.756465
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        13 53 01 77                                      .S.w            
+> HCI Event: Number of Completed Packets (0x13) plen 5            #27 11.759456
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5            #28 11.760457
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5            #29 11.766411
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> ACL Data RX: Handle 2 flags 0x02 dlen 12                        #30 11.771927
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 09 e1 05 13 8d aa                          ........        
+> ACL Data RX: Handle 2 flags 0x02 dlen 9                         #31 11.771931
+      Channel: 65 len 5 [PSM 0 mode Basic (0x00)] {chan 65535}
+        11 ff 01 21 a3                                   ...!.           
+> ACL Data RX: Handle 2 flags 0x02 dlen 8                         #32 11.771931
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        13 73 01 5d                                      .s.]            
+< HCI Command: LE Set Extended Scan Par.. (0x08|0x0041) plen 13  #33 640.454792
+        Own address type: Public (0x00)
+        Filter policy: Ignore not in accept list (0x01)
+        PHYs: 0x05
+        Entry 0: LE 1M
+          Type: Passive (0x00)
+          Interval: 60.000 msec (0x0060)
+          Window: 60.000 msec (0x0060)
+        Entry 1: LE Coded
+          Type: Passive (0x00)
+          Interval: 180.000 msec (0x0120)
+          Window: 180.000 msec (0x0120)
+> HCI Event: Command Complete (0x0e) plen 4                      #34 640.456536
+      LE Set Extended Scan Parameters (0x08|0x0041) ncmd 2
+        Status: Success (0x00)
+< HCI Command: LE Set Extended Scan Enable (0x08|0x0042) plen 6  #35 640.456593
+        Extended scan: Enabled (0x01)
+        Filter duplicates: Enabled (0x01)
+        Duration: 0 msec (0x0000)
+        Period: 0.00 sec (0x0000)
+> HCI Event: Command Complete (0x0e) plen 4                      #36 640.457523
+      LE Set Extended Scan Enable (0x08|0x0042) ncmd 2
+        Status: Success (0x00)
+< ACL Data TX: Handle 2 flags 0x00 dlen 18                       #37 650.464280
+      Channel: 65 len 14 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 15 83 11 02 f0 07 00 f0 03 00 07 70        .............p  
+> HCI Event: Number of Completed Packets (0x13) plen 5           #38 650.481595
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> ACL Data RX: Handle 2 flags 0x02 dlen 18                       #39 650.507928
+      Channel: 65 len 14 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 15 81 11 02 e0 07 00 f0 03 00 07 aa        ..............  
+< ACL Data TX: Handle 2 flags 0x00 dlen 8                        #40 650.508050
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        0b 3f 01 59                                      .?.Y            
+> HCI Event: Number of Completed Packets (0x13) plen 5           #41 650.531593
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> ACL Data RX: Handle 2 flags 0x02 dlen 8                        #42 650.563936
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        0b 73 01 92                                      .s..            
+> ACL Data RX: Handle 2 flags 0x02 dlen 12                       #43 650.563941
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 09 e3 05 0b 8d aa                          ........        
+< ACL Data TX: Handle 2 flags 0x00 dlen 12                       #44 650.564066
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 09 e3 05 0b 8d 70                          .......p        
+< ACL Data TX: Handle 2 flags 0x00 dlen 12                       #45 650.564099
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 09 e1 05 0b 8d 70                          .......p        
+< ACL Data TX: Handle 2 flags 0x00 dlen 8                        #46 650.564564
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        0b 53 01 b8                                      .S..            
+< ACL Data TX: Handle 2 flags 0x00 dlen 18                       #47 650.564862
+      Channel: 65 len 14 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 15 83 11 04 f0 07 00 f0 03 00 07 70        .............p  
+> HCI Event: Number of Completed Packets (0x13) plen 5           #48 650.608595
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5           #49 650.610596
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5           #50 650.611587
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5           #51 650.612586
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> ACL Data RX: Handle 2 flags 0x02 dlen 12                       #52 650.615942
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 09 e1 05 0b 8d aa                          ........        
+> ACL Data RX: Handle 2 flags 0x02 dlen 9                        #53 650.615946
+      Channel: 65 len 5 [PSM 0 mode Basic (0x00)] {chan 65535}
+        09 ff 01 21 5c                                   ...!\           
+> ACL Data RX: Handle 2 flags 0x02 dlen 8                        #54 650.615947
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        0b 73 01 92                                      .s..            
+> ACL Data RX: Handle 2 flags 0x02 dlen 18                       #55 650.615947
+      Channel: 65 len 14 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 15 81 11 04 e0 07 00 f0 03 00 07 aa        ..............  
+< ACL Data TX: Handle 2 flags 0x00 dlen 8                        #56 650.616082
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        13 3f 01 96                                      .?..            
+> HCI Event: Number of Completed Packets (0x13) plen 5           #57 650.619593
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> ACL Data RX: Handle 2 flags 0x02 dlen 8                        #58 650.627939
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        13 73 01 5d                                      .s.]            
+> ACL Data RX: Handle 2 flags 0x02 dlen 12                       #59 650.627943
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 09 e3 05 13 8d aa                          ........        
+< ACL Data TX: Handle 2 flags 0x00 dlen 12                       #60 650.628072
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 09 e3 05 13 8d 70                          .......p        
+< ACL Data TX: Handle 2 flags 0x00 dlen 12                       #61 650.628105
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        03 ef 09 e1 05 13 8d 70                          .......p        
+< ACL Data TX: Handle 2 flags 0x00 dlen 8                        #62 650.628526
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        13 53 01 77                                      .S.w            
+> HCI Event: Number of Completed Packets (0x13) plen 5           #63 650.630548
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> ACL Data RX: Handle 2 flags 0x02 dlen 12                       #64 650.631863
+      Channel: 65 len 8 [PSM 0 mode Basic (0x00)] {chan 65535}
+        01 ef 09 e1 05 13 8d aa                          ........        
+< ACL Data TX: Handle 2 flags 0x00 dlen 9                        #65 650.631975
+      Channel: 65 len 5 [PSM 0 mode Basic (0x00)] {chan 65535}
+        13 ff 01 21 79                                   ...!y           
+> HCI Event: Number of Completed Packets (0x13) plen 5           #66 650.632528
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5           #67 650.633537
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> HCI Event: Number of Completed Packets (0x13) plen 5           #68 650.636514
+        Num handles: 1
+        Handle: 2
+        Count: 1
+> ACL Data RX: Handle 2 flags 0x02 dlen 9                        #69 650.639835
+      Channel: 65 len 5 [PSM 0 mode Basic (0x00)] {chan 65535}
+        11 ff 01 21 a3                                   ...!.           
+> ACL Data RX: Handle 2 flags 0x02 dlen 8                        #70 650.639835
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        13 73 01 5d                                      .s.]            
+> ACL Data RX: Handle 2 flags 0x02 dlen 8                        #71 650.639835
+      Channel: 65 len 4 [PSM 0 mode Basic (0x00)] {chan 65535}
+        13 1f 01 bc                                      ....            

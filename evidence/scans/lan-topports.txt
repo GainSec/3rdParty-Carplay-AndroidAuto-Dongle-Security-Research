@@ -1,0 +1,12 @@
+# Nmap 7.98 scan initiated Sat Jan 10 04:13:50 2026 as: /usr/lib/nmap/nmap -sV -sC -Pn --top-ports 200 -oN /home/nigel/autopro/lan-topports.txt 192.168.1.101
+Nmap scan report for 192.168.1.101
+Host is up (0.0057s latency).
+Not shown: 199 closed tcp ports (reset)
+PORT   STATE SERVICE VERSION
+80/tcp open  http    BusyBox httpd 1.13
+|_http-title:  
+MAC Address: 14:85:54:03:1F:B6 (Earda Technologies)
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Sat Jan 10 04:13:57 2026 -- 1 IP address (1 host up) scanned in 7.19 seconds

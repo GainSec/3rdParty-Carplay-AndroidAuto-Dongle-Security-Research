@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MAYTON Pro2 - File Upload Method</title>
+    <style>
+        body { font-family: -apple-system, monospace; background: #1a1a2e; color: #eee; padding: 20px; max-width: 900px; margin: 0 auto; }
+        h1 { color: #00ff88; }
+        h2 { color: #00cc66; border-bottom: 1px solid #333; padding-bottom: 5px; }
+        h3 { color: #00aa55; }
+        code { background: #0f0f1a; padding: 2px 6px; border-radius: 3px; color: #00ff88; }
+        pre { background: #0f0f1a; padding: 15px; border-radius: 8px; overflow-x: auto; border: 1px solid #333; }
+        .note { background: #2a2a3a; padding: 10px; border-left: 3px solid #00ff88; margin: 10px 0; }
+        .warn { background: #3a2a2a; padding: 10px; border-left: 3px solid #ff4444; margin: 10px 0; }
+        .info { background: #2a2a3a; padding: 10px; border-left: 3px solid #4488ff; margin: 10px 0; }
+        table { border-collapse: collapse; width: 100%; margin: 10px 0; }
+        th, td { border: 1px solid #333; padding: 8px; text-align: left; }
+        th { background: #2a2a3a; }
+    </style>
+</head>
+<body>
+    <h1>MAYTON Pro2 - File Upload Method</h1>
+    <p>How to transfer binary files to the dongle</p>
+
+    <h2>Overview</h2>
+    <div class="info">
+        <strong>Problem:</strong> The dongle lacks SSH, SCP, wget, curl, and nc. Heredocs through the bind shell only work for text files.<br>
+        <strong>Solution:</strong> Create a custom CGI script on the device that receives HTTP POST data and saves it to disk.
+    </div>
+
+    <h2>How It Works</h2>
+    <p>The dongle runs BusyBox httpd with this configuration:</p>
+    <table>
+        <tr><th>Component</th><th>Path</th><th>Description</th></tr>
+        <tr><td>Document Root</td><td><code>/tmp/ota/www/</code></td><td>Static files served here</td></tr>
+        <tr><td>CGI Directory</td><td><code>/tmp/ota/www/cgi-bin/</code></td><td>Scripts executed on request</td></tr>
+        <tr><td>Web Server Port</td><td><code>80</code></td><td>Standard HTTP</td></tr>
+    </table>
+
+    <p>When you access <code>http://192.168.1.101/cgi-bin/upload.cgi</code>, httpd:</p>
+    <ol>
+        <li>Maps the URL to <code>/tmp/ota/www/cgi-bin/upload.cgi</code></li>
+        <li>Sees it's executable in cgi-bin directory</li>
+        <li>Runs it as a CGI script</li>
+        <li>Passes POST body to stdin, query string as <code>$QUERY_STRING</code></li>
+    </ol>
+
+    <h2>Step 1: Create upload.cgi</h2>
+    <div class="warn">
+        <strong>Note:</strong> upload.cgi lives in <code>/tmp/</code> (tmpfs) so it must be recreated after each reboot.
+    </div>
+
+    <p>From Kali (connected to dongle hotspot MAYTON_Pro2-3C48, password: 88888888):</p>
+    <pre>
+cat &lt;&lt; "EOF" | nc 192.168.1.101 4444 -w 3
+cat > /tmp/ota/www/cgi-bin/upload.cgi &lt;&lt; "SCRIPT"
+#!/bin/sh
+echo "Content-Type: text/plain"
+echo ""
+FILENAME="\${QUERY_STRING#file=}"
+if [ -z "\$FILENAME" ]; then
+    echo "ERROR: no file param"
+    exit 1
+fi
+mkdir -p "\$(dirname "/tmp/cpcp/\$FILENAME")"
+cat > "/tmp/cpcp/\$FILENAME"
+chmod +x "/tmp/cpcp/\$FILENAME"
+echo "OK: \$FILENAME"
+SCRIPT
+chmod +x /tmp/ota/www/cgi-bin/upload.cgi
+EOF
+    </pre>
+
+    <h3>Verify upload.cgi was created:</h3>
+    <pre>
+echo "cat /tmp/ota/www/cgi-bin/upload.cgi" | nc 192.168.1.101 4444 -w 2
+    </pre>
+
+    <h3>List existing CGI scripts:</h3>
+    <pre>
+echo "ls -la /tmp/ota/www/cgi-bin/" | nc 192.168.1.101 4444 -w 2
+    </pre>
+
+    <h2>Step 2: Upload Binary Files</h2>
+    <p>Once upload.cgi exists, use curl to POST binary data:</p>
+    <pre>
+# Upload cpcp binary
+curl -s --data-binary @/home/nigel/autopro/cpcp/cpcp \
+  "http://192.168.1.101/cgi-bin/upload.cgi?file=cpcp"
+
+# Upload web files
+curl -s --data-binary @/home/nigel/autopro/cpcp/www/index.html \
+  "http://192.168.1.101/cgi-bin/upload.cgi?file=www/index.html"
+
+curl -s --data-binary @/home/nigel/autopro/cpcp/www/css/cpcp.css \
+  "http://192.168.1.101/cgi-bin/upload.cgi?file=www/css/cpcp.css"
+
+curl -s --data-binary @/home/nigel/autopro/cpcp/www/js/cpcp.js \
+  "http://192.168.1.101/cgi-bin/upload.cgi?file=www/js/cpcp.js"
+    </pre>
+
+    <h3>Verify files were uploaded:</h3>
+    <pre>
+echo "ls -la /tmp/cpcp/" | nc 192.168.1.101 4444 -w 2
+echo "ls -la /tmp/cpcp/www/" | nc 192.168.1.101 4444 -w 2
+    </pre>
+
+    <h2>Step 3: Run cpcp</h2>
+    <pre>
+echo "killall lylinkapp 2>/dev/null; cd /tmp/cpcp && ./cpcp -w ./www &" | nc 192.168.1.101 4444 -w 2
+    </pre>
+
+    <h3>Verify it's running:</h3>
+    <pre>
+# Check process
+echo "ps | grep cpcp" | nc 192.168.1.101 4444 -w 2
+
+# Test API
+curl http://192.168.1.101:8890/api/info
+
+# Access web UI
+# Open browser to: http://192.168.1.101:8890
+    </pre>
+
+    <h2>Alternative: Persistent Storage</h2>
+    <div class="note">
+        <strong>Persistent partition:</strong> <code>/mnt/UDISK</code> (jffs2, ~832KB free, survives reboots)
+    </div>
+
+    <p>To save to persistent storage instead of /tmp, modify upload.cgi to use <code>/mnt/UDISK/cpcp/</code>:</p>
+    <pre>
+cat &lt;&lt; "EOF" | nc 192.168.1.101 4444 -w 3
+cat > /tmp/ota/www/cgi-bin/upload.cgi &lt;&lt; "SCRIPT"
+#!/bin/sh
+echo "Content-Type: text/plain"
+echo ""
+FILENAME="\${QUERY_STRING#file=}"
+if [ -z "\$FILENAME" ]; then
+    echo "ERROR: no file param"
+    exit 1
+fi
+mkdir -p "\$(dirname "/mnt/UDISK/cpcp/\$FILENAME")"
+cat > "/mnt/UDISK/cpcp/\$FILENAME"
+chmod +x "/mnt/UDISK/cpcp/\$FILENAME"
+echo "OK: \$FILENAME"
+SCRIPT
+chmod +x /tmp/ota/www/cgi-bin/upload.cgi
+EOF
+    </pre>
+
+    <div class="warn">
+        <strong>Warning:</strong> /mnt/UDISK only has ~832KB free. The cpcp binary is ~170KB so it fits, but be mindful of space.
+    </div>
+
+    <h2>Complete Deployment Script</h2>
+    <p>Run this from Kali to deploy cpcp in one go:</p>
+    <pre>
+#!/bin/bash
+# deploy-cpcp.sh - Deploy cpcp to MAYTON Pro2
+
+HOST="192.168.1.101"
+CPCP_DIR="/home/nigel/autopro/cpcp"
+
+echo "[+] Creating upload.cgi..."
+cat &lt;&lt; "EOF" | nc $HOST 4444 -w 3
+cat > /tmp/ota/www/cgi-bin/upload.cgi &lt;&lt; "SCRIPT"
+#!/bin/sh
+echo "Content-Type: text/plain"
+echo ""
+FILENAME="${QUERY_STRING#file=}"
+mkdir -p "$(dirname "/tmp/cpcp/$FILENAME")"
+cat > "/tmp/cpcp/$FILENAME"
+chmod +x "/tmp/cpcp/$FILENAME"
+echo "OK: $FILENAME"
+SCRIPT
+chmod +x /tmp/ota/www/cgi-bin/upload.cgi
+EOF
+
+sleep 1
+
+echo "[+] Uploading cpcp binary..."
+curl -s --data-binary @${CPCP_DIR}/cpcp "http://${HOST}/cgi-bin/upload.cgi?file=cpcp"
+
+echo "[+] Uploading web files..."
+curl -s --data-binary @${CPCP_DIR}/www/index.html "http://${HOST}/cgi-bin/upload.cgi?file=www/index.html"
+curl -s --data-binary @${CPCP_DIR}/www/css/cpcp.css "http://${HOST}/cgi-bin/upload.cgi?file=www/css/cpcp.css"
+curl -s --data-binary @${CPCP_DIR}/www/js/cpcp.js "http://${HOST}/cgi-bin/upload.cgi?file=www/js/cpcp.js"
+
+echo "[+] Starting cpcp..."
+echo "killall lylinkapp 2>/dev/null; cd /tmp/cpcp && ./cpcp -w ./www &" | nc $HOST 4444 -w 2
+
+sleep 2
+echo "[+] Verifying..."
+curl -s http://${HOST}:8890/api/info
+
+echo "[+] Done! Access http://${HOST}:8890"
+    </pre>
+
+    <h2>Troubleshooting</h2>
+    <table>
+        <tr><th>Issue</th><th>Solution</th></tr>
+        <tr><td><code>nc: connection refused</code></td><td>Not connected to dongle hotspot, or bind shell not running</td></tr>
+        <tr><td><code>curl: (7) Failed to connect</code></td><td>httpd not running or wrong IP</td></tr>
+        <tr><td><code>404 Not Found</code></td><td>upload.cgi doesn't exist - recreate it</td></tr>
+        <tr><td><code>ERROR: no file param</code></td><td>Missing <code>?file=filename</code> in URL</td></tr>
+        <tr><td><code>Permission denied</code></td><td>upload.cgi not executable - run chmod +x</td></tr>
+        <tr><td>Binary doesn't run</td><td>Check architecture with <code>file cpcp</code> - must be ARM32</td></tr>
+    </table>
+
+    <h2>History</h2>
+    <p>This method was originally devised to transfer the cpctl binary (900KB) to the dongle.
+    The device lacks standard transfer tools (SSH, wget, nc), so a custom CGI script was created
+    via the bind shell to receive HTTP POST uploads.</p>
+
+    <p>Session: January 18, 2026 - cpctl deployment</p>
+
+</body>
+</html>

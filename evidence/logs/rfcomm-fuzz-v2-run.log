@@ -1,0 +1,116 @@
+[2026-01-11T06:41:18.514617+00:00] RFCOMM Fuzz v2: mac=14:85:54:03:1F:B7, channels=[1, 2, 7]
+[2026-01-11T06:41:18.514697+00:00] Establishing ACL link...
+[2026-01-11T06:41:19.838770+00:00] Generated 33 payloads
+[2026-01-11T06:41:19.838991+00:00] [CH 1] connecting...
+[2026-01-11T06:41:20.643503+00:00] [CH 1] connected, fuzzing 33 payloads
+[2026-01-11T06:41:20.644079+00:00] [CH 1] payload 0: sent 2572/8192 bytes
+[2026-01-11T06:41:20.694411+00:00] [CH 1] payload 1: sent 256/256 bytes
+[2026-01-11T06:41:20.744690+00:00] [CH 1] payload 2: sent 10/10 bytes
+[2026-01-11T06:41:20.794907+00:00] [CH 1] payload 3: sent 150/150 bytes
+[2026-01-11T06:41:20.845209+00:00] [CH 1] payload 4: sent 512/512 bytes
+[2026-01-11T06:41:20.895595+00:00] [CH 1] payload 5: sent 8/8 bytes
+[2026-01-11T06:41:20.945932+00:00] [CH 1] payload 6: sent 200/200 bytes
+[2026-01-11T06:41:20.996298+00:00] [CH 1] payload 7: sent 256/256 bytes
+[2026-01-11T06:41:21.046714+00:00] [CH 1] payload 8: sent 1017/1024 bytes
+[2026-01-11T06:41:21.097122+00:00] [CH 1] payload 9: sent 200/200 bytes
+[2026-01-11T06:41:21.147507+00:00] [CH 1] payload 10: sent 1024/1024 bytes
+[2026-01-11T06:41:21.197896+00:00] [CH 1] payload 11: sent 64/64 bytes
+[2026-01-11T06:41:21.248269+00:00] [CH 1] payload 12: sent 1/1 bytes
+[2026-01-11T06:41:21.298653+00:00] [CH 1] payload 13: sent 256/256 bytes
+[2026-01-11T06:41:21.349028+00:00] [CH 1] payload 14: sent 0/0 bytes
+[2026-01-11T06:41:21.399392+00:00] [CH 1] payload 15: sent 18/18 bytes
+[2026-01-11T06:41:21.449757+00:00] [CH 1] payload 16: sent 32/32 bytes
+[2026-01-11T06:41:21.500116+00:00] [CH 1] payload 17: sent 40/1000 bytes
+[2026-01-11T06:41:21.550474+00:00] [CH 1] payload 18: sent 128/128 bytes
+[2026-01-11T06:41:21.600930+00:00] [CH 1] payload 19: sent 4096/4096 bytes
+[2026-01-11T06:41:21.651383+00:00] [CH 1] payload 20: sent 4096/4096 bytes
+[2026-01-11T06:41:21.701812+00:00] [CH 1] payload 21: sent 256/256 bytes
+[2026-01-11T06:41:21.752179+00:00] [CH 1] payload 22: sent 256/256 bytes
+[2026-01-11T06:41:21.802655+00:00] [CH 1] payload 23: sent 2048/2048 bytes
+[2026-01-11T06:41:21.853093+00:00] [CH 1] payload 24: sent 4096/4096 bytes
+[2026-01-11T06:41:21.903467+00:00] [CH 1] payload 25: sent 16/16 bytes
+[2026-01-11T06:41:21.953851+00:00] [CH 1] payload 26: sent 11/11 bytes
+[2026-01-11T06:41:22.004274+00:00] [CH 1] payload 27: sent 1024/1024 bytes
+[2026-01-11T06:41:22.054699+00:00] [CH 1] payload 28: sent 1/1 bytes
+[2026-01-11T06:41:22.105217+00:00] [CH 1] payload 29: sent 2302/4096 bytes
+[2026-01-11T06:41:22.155626+00:00] [CH 1] payload 30: sent 8192/8192 bytes
+[2026-01-11T06:41:22.206011+00:00] [CH 1] payload 31: sent 512/512 bytes
+[2026-01-11T06:41:22.256421+00:00] [CH 1] payload 32: sent 4/4 bytes
+[2026-01-11T06:41:22.510475+00:00] [CH 1] done - 0 disconnects/crashes detected
+[2026-01-11T06:41:23.510900+00:00] [CH 2] connecting...
+[2026-01-11T06:41:23.814105+00:00] [CH 2] connected, fuzzing 33 payloads
+[2026-01-11T06:41:23.814542+00:00] [CH 2] payload 0: sent 2384/8192 bytes
+[2026-01-11T06:41:23.864878+00:00] [CH 2] payload 1: sent 256/256 bytes
+[2026-01-11T06:41:23.915286+00:00] [CH 2] payload 2: sent 10/10 bytes
+[2026-01-11T06:41:23.965744+00:00] [CH 2] payload 3: sent 150/150 bytes
+[2026-01-11T06:41:24.016098+00:00] [CH 2] payload 4: sent 512/512 bytes
+[2026-01-11T06:41:24.066471+00:00] [CH 2] payload 5: sent 8/8 bytes
+[2026-01-11T06:41:24.116851+00:00] [CH 2] payload 6: sent 200/200 bytes
+[2026-01-11T06:41:24.167205+00:00] [CH 2] payload 7: sent 256/256 bytes
+[2026-01-11T06:41:24.217683+00:00] [CH 2] payload 8: sent 1024/1024 bytes
+[2026-01-11T06:41:24.268106+00:00] [CH 2] payload 9: sent 200/200 bytes
+[2026-01-11T06:41:24.318492+00:00] [CH 2] payload 10: sent 1024/1024 bytes
+[2026-01-11T06:41:24.368869+00:00] [CH 2] payload 11: sent 64/64 bytes
+[2026-01-11T06:41:24.419243+00:00] [CH 2] payload 12: sent 1/1 bytes
+[2026-01-11T06:41:24.469631+00:00] [CH 2] payload 13: sent 256/256 bytes
+[2026-01-11T06:41:24.519982+00:00] [CH 2] payload 14: sent 0/0 bytes
+[2026-01-11T06:41:24.570311+00:00] [CH 2] payload 15: sent 18/18 bytes
+[2026-01-11T06:41:24.620701+00:00] [CH 2] payload 16: sent 32/32 bytes
+[2026-01-11T06:41:24.671128+00:00] [CH 2] payload 17: sent 41/1000 bytes
+[2026-01-11T06:41:24.721488+00:00] [CH 2] payload 18: sent 128/128 bytes
+[2026-01-11T06:41:24.771932+00:00] [CH 2] payload 19: sent 4096/4096 bytes
+[2026-01-11T06:41:24.822358+00:00] [CH 2] payload 20: sent 4096/4096 bytes
+[2026-01-11T06:41:24.872755+00:00] [CH 2] payload 21: sent 256/256 bytes
+[2026-01-11T06:41:24.923154+00:00] [CH 2] payload 22: sent 256/256 bytes
+[2026-01-11T06:41:24.973601+00:00] [CH 2] payload 23: sent 2048/2048 bytes
+[2026-01-11T06:41:25.024031+00:00] [CH 2] payload 24: sent 4096/4096 bytes
+[2026-01-11T06:41:25.074416+00:00] [CH 2] payload 25: sent 16/16 bytes
+[2026-01-11T06:41:25.124828+00:00] [CH 2] payload 26: sent 11/11 bytes
+[2026-01-11T06:41:25.175213+00:00] [CH 2] payload 27: sent 1024/1024 bytes
+[2026-01-11T06:41:25.225594+00:00] [CH 2] payload 28: sent 1/1 bytes
+[2026-01-11T06:41:25.276129+00:00] [CH 2] payload 29: sent 2950/4096 bytes
+[2026-01-11T06:41:25.326621+00:00] [CH 2] payload 30: sent 8192/8192 bytes
+[2026-01-11T06:41:25.377020+00:00] [CH 2] payload 31: sent 512/512 bytes
+[2026-01-11T06:41:25.427382+00:00] [CH 2] payload 32: sent 4/4 bytes
+[2026-01-11T06:41:25.681290+00:00] [CH 2] done - 0 disconnects/crashes detected
+[2026-01-11T06:41:26.687108+00:00] [CH 7] connecting...
+[2026-01-11T06:41:26.990607+00:00] [CH 7] connected, fuzzing 33 payloads
+[2026-01-11T06:41:26.990771+00:00] [CH 7] payload 0: sent 1476/8192 bytes
+[2026-01-11T06:41:27.040936+00:00] [CH 7] payload 0: recv 11 bytes: b'AT+BRSF=0\n\n'
+[2026-01-11T06:41:27.041039+00:00] [CH 7] payload 1: sent 256/256 bytes
+[2026-01-11T06:41:27.091248+00:00] [CH 7] payload 2: sent 10/10 bytes
+[2026-01-11T06:41:27.141572+00:00] [CH 7] payload 3: sent 150/150 bytes
+[2026-01-11T06:41:27.192007+00:00] [CH 7] payload 4: sent 512/512 bytes
+[2026-01-11T06:41:27.242412+00:00] [CH 7] payload 5: sent 8/8 bytes
+[2026-01-11T06:41:27.292835+00:00] [CH 7] payload 6: sent 200/200 bytes
+[2026-01-11T06:41:27.343271+00:00] [CH 7] payload 7: sent 256/256 bytes
+[2026-01-11T06:41:27.393611+00:00] [CH 7] payload 8: sent 1024/1024 bytes
+[2026-01-11T06:41:27.443950+00:00] [CH 7] payload 9: sent 200/200 bytes
+[2026-01-11T06:41:27.494374+00:00] [CH 7] payload 10: sent 1024/1024 bytes
+[2026-01-11T06:41:27.544767+00:00] [CH 7] payload 11: OS error: [Errno 5] Input/output error
+[2026-01-11T06:41:29.051259+00:00] [CH 7] payload 12: sent 1/1 bytes
+[2026-01-11T06:41:29.101451+00:00] [CH 7] payload 12: recv 11 bytes: b'AT+BRSF=0\n\n'
+[2026-01-11T06:41:29.101559+00:00] [CH 7] payload 13: sent 256/256 bytes
+[2026-01-11T06:41:29.151721+00:00] [CH 7] payload 14: sent 0/0 bytes
+[2026-01-11T06:41:29.201957+00:00] [CH 7] payload 15: sent 18/18 bytes
+[2026-01-11T06:41:29.252274+00:00] [CH 7] payload 16: sent 32/32 bytes
+[2026-01-11T06:41:29.302541+00:00] [CH 7] payload 17: sent 40/1000 bytes
+[2026-01-11T06:41:29.352788+00:00] [CH 7] payload 18: sent 128/128 bytes
+[2026-01-11T06:41:29.402989+00:00] [CH 7] payload 19: sent 4096/4096 bytes
+[2026-01-11T06:41:29.453273+00:00] [CH 7] payload 20: OS error: [Errno 5] Input/output error
+[2026-01-11T06:41:30.957368+00:00] [CH 7] payload 21: sent 256/256 bytes
+[2026-01-11T06:41:31.007556+00:00] [CH 7] payload 21: recv 11 bytes: b'AT+BRSF=0\n\n'
+[2026-01-11T06:41:31.007682+00:00] [CH 7] payload 22: sent 256/256 bytes
+[2026-01-11T06:41:31.057855+00:00] [CH 7] payload 23: sent 2048/2048 bytes
+[2026-01-11T06:41:31.108112+00:00] [CH 7] payload 24: sent 4096/4096 bytes
+[2026-01-11T06:41:31.158405+00:00] [CH 7] payload 25: sent 16/16 bytes
+[2026-01-11T06:41:31.208825+00:00] [CH 7] payload 26: OS error: [Errno 5] Input/output error
+[2026-01-11T06:41:32.715751+00:00] [CH 7] payload 27: sent 1024/1024 bytes
+[2026-01-11T06:41:32.766164+00:00] [CH 7] payload 27: recv 11 bytes: b'AT+BRSF=0\n\n'
+[2026-01-11T06:41:32.766394+00:00] [CH 7] payload 28: sent 1/1 bytes
+[2026-01-11T06:41:32.816814+00:00] [CH 7] payload 29: sent 2972/4096 bytes
+[2026-01-11T06:41:32.867273+00:00] [CH 7] payload 30: sent 8192/8192 bytes
+[2026-01-11T06:41:32.917676+00:00] [CH 7] payload 31: sent 512/512 bytes
+[2026-01-11T06:41:32.968068+00:00] [CH 7] payload 32: OS error: [Errno 5] Input/output error
+[2026-01-11T06:41:34.678241+00:00] [CH 7] done - 4 disconnects/crashes detected
+[2026-01-11T06:41:35.678666+00:00] Fuzz complete.
